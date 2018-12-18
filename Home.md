@@ -1,3 +1,5 @@
+开发者请前往[这里](https://github.com/zacyu/bilibili-helper/blob/master/docs/main.md)
+
 此Wiki的内容完全 **面向软件使用者** 编写
 
 文档版本：0.0.1
