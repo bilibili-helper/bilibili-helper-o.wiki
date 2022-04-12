@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 开发者请前往[这里](https://github.com/zacyu/bilibili-helper/blob/master/docs/main.md)
 
 此Wiki的内容完全 **面向软件使用者** 编写
